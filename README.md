@@ -5,6 +5,7 @@ Computer Systems graduate (BSc, 2:1) with professional experience developing sof
 
 ## Currently Working On
 I am currently working on learning more about AI, how its used as a tool, how it can be implemented, and how avoid over-reliance during development.
+
 Projects covering this would be:
 - Dog food Ingredient AI Analyser
 - Email Organizer
@@ -22,42 +23,65 @@ A variety of concepts have been covered during university and during my free tim
 ### Personal
 ___
 
-**Dog food Ingredient AI Analyser**
+#### Dog food Ingredient AI Analyser
+
+*Javascript • Ollama • PostgreSQL*
 
 Currently creating an application that accepts dog food data, displays and graphs the data in a dashboard, and allows for AI interaction through a chat bot from locally hosted LLMs, allowing pet owners to inquire about the different compositions of types and brands of dog food (may expand into additional types of pet food). This is not intended to provide feeding advice, but rather, a tool to investigate allergens that may be present within ingredients but not clearly displayed.
 
 Repository will be available soon.
 
-**Bus Tracker**
+#### Bus Tracker
+
+*Python • API*
 
 During University, I waited for buses that once had tracking, then did not, then left me waiting 3 hours in the cold for the next bus. I am currently creating a website that replicates the tracking of these buses but will maintain a record of their last known location as well as display a full map of buses taking the same route.
 
 Repository will be available soon.
 
-**Nightclub Startup (MVP)**
+#### Nightclub Startup (MVP)
+
+*React Expo • Supabase • Typescript*
 
 Together with a friend, we developed a MVP for a mobile application that was planned to cover everything a person would need for a night out; group/ invite only chats, bar map, incident reporting, song voting, QR code profile (for bar auditing and open bar concepts), settings, and app themes. It was created using React Expo and Supabase as a turborepo since a staff app was planned but never properly developed, stopping once profile data could be viewed after scanning a users QR code.
 
 Preview is available upon request.
 
-**[Deep Reinforcement Learning](https://github.com/Kyle-R-H/Deep-Reinforcement-Learning)**
+#### Deep Reinforcement Learning
+
+*Python • Gymnasium • Machine Learning*
 
 Learning RL using gym and custom environments. Started in university and continued after graduating
+
+**[View Repository](https://github.com/Kyle-R-H/Deep-Reinforcement-Learning)**
 
 
 ### University
 ___
-**[Live Audio-to-Score Polyphony](https://github.com/Kyle-R-H/Live-Audio-to-Score-Polyphony)**
+
+#### Live Audio-to-Score Polyphony
+
+*Javascript • Web Audio API • Audio Processing • Docker*
 
 Real-time Interactive Music Score Tracking Using Live Microphone Input. Achieved Monophony and currently researching into polyphony concepts, expanding upon chroma values, Fourier transforms, dynamic time warping, distance alignment, and allowing score conversion.
 
-**[Hackaton: Lab Timetable](https://github.com/Kyle-R-H/Lab_Timetable_Hackaton)**
+**[View Repository](https://github.com/Kyle-R-H/Live-Audio-to-Score-Polyphony)**
+
+#### Hackaton: Lab Timetable
+
+*React • Supabase • NextJS*
 
 A Timetable for University Lab room that was created during a weekend long hackaton during fourth year of university
 
-**[Data Mining Project](https://github.com/Kyle-R-H/Data-Mining-Group-Project)**
+**[View Repository](https://github.com/Kyle-R-H/Lab_Timetable_Hackaton)**
+
+#### Data Mining Project
+
+*Python • Machine Learning*
 
 A project during the last semester of my degree covering the usage of ML on datasets, where a list of music data was provided and processed. 
+
+**[View Repository](https://github.com/Kyle-R-H/Data-Mining-Group-Project)**
 
 
 ## Learning
